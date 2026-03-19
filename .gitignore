@@ -1,0 +1,6 @@
+node_modules/
+.env
+data/permissions.json
+data/autosay.json
+data/locks.json
+data/reactionroles.json
